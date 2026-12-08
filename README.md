@@ -72,6 +72,10 @@ Lessons: read the load report (body layers such as embeddings must never be drop
 | `05_eval_ood.ipynb` | Out-of-distribution evaluation on Qualifire |
 | `99_scratch_debugging.ipynb` | Debugging notes (hooks, NaN checks) |
 
+## Follow-up: agent harness
+
+The [`agent-harness/`](agent-harness/) folder uses this work in an agent setting: an email-assistant agent built in Inspect, tested against prompt injections hidden in emails, with a detector placed inside the agent's tool as a guard.
+
 ## Credits and licences
 
 - **deepset/prompt-injections** (Apache 2.0): training and in-domain test data.
